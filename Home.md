@@ -1,1 +1,3 @@
-Welcome to the the_unexampled_family wiki!
+# Raising Anomalies
+### The story of a family who designed and defined their own non-traditional culture
+_by Randy Tolentino_
