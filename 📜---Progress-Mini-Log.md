@@ -1,3 +1,9 @@
+**Sunday, November 17, 2019**
+- converted outline to Google Drive structure
+- designed 5th potential cover
+- began Introduction chapter
+- researched publishing methods
+
 **Saturday, November 16, 2019**
 - opened a repository for site, progress tracking
 - researched Wise Ink, an indie author book publisher
