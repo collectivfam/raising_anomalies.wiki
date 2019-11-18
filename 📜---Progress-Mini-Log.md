@@ -1,3 +1,7 @@
+**Monday, November 18, 2019**
+- slight edits to Introduction chapter, first section
+- researched IngramSpark vs KDP print on demand options
+
 **Sunday, November 17, 2019**
 - converted outline to Google Drive structure
 - designed 5th potential cover
