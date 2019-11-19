@@ -1,6 +1,12 @@
+**Tuesday, November 19, 2019**
+- Continued Introduction, Section II
+- prepared questions for Bobby's dad (self-published author)
+
 **Monday, November 18, 2019**
 - slight edits to Introduction chapter, first section
 - researched IngramSpark vs KDP print on demand options
+- edited Introduction, Section I, while at Pax's RE class
+- discussed book with Eric, Hyun, Josh, and Bobby
 
 **Sunday, November 17, 2019**
 - converted outline to Google Drive structure
