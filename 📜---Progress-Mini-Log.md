@@ -1,3 +1,10 @@
+**Wednesday, November 19, 2019**
+- Continued Introduction, Section II (maybe section III?)
+- Researching patterns in content organization, looking at Garrison Keillor's "The Keillor Reader" for now
+- Received answers from Bobby's Dad, marinating on them
+- Slight update to the website (updated with another draft subheading)
+- Tweaked the mint design (in Figma) for what might represent an anomaly
+
 **Tuesday, November 19, 2019**
 - Continued Introduction, Section II
 - prepared questions for Bobby's dad (self-published author)
