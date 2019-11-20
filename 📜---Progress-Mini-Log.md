@@ -1,4 +1,4 @@
-**Wednesday, November 19, 2019**
+**Wednesday, November 20, 2019**
 - Continued Introduction, Section II (maybe section III?)
 - Researching patterns in content organization, looking at Garrison Keillor's "The Keillor Reader" for now
 - Received answers from Bobby's Dad, marinating on them
