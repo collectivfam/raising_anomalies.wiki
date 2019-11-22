@@ -1,3 +1,10 @@
+**Friday, November 22, 2019**
+- Worked on the site's hero section
+
+**Thursday, November 21, 2019**
+- Continued Introduction, Section II (small update)
+- Stepped outside of the Introduction work to outline a separate article for Better Humans
+
 **Wednesday, November 20, 2019**
 - Continued Introduction, Section II (maybe section III?)
 - Researching patterns in content organization, looking at Garrison Keillor's "The Keillor Reader" for now
