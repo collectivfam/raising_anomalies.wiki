@@ -1,3 +1,25 @@
+## Monday, November 25, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Finished drafting Introduction
+- Began Chapter 1, A Small Life
+
+<br>
+
+## Sunday, November 24, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Added FAQ page
+- removing updates section on homepage, and adding page
+
+<br>
+
+## Saturday, November 23, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️
+- Created book mock for the website (all placeholder)
+- Redid navigation
+- Worked on hero
+
+<br>
+
 ## Friday, November 22, 2019
 **Motivation level:** ⭐️⭐️⭐️⭐️
 - Worked on the site's hero section
