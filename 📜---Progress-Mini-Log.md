@@ -1,3 +1,49 @@
+## Sunday, December 1, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Purchased my first Author's Chair (and ottomon)
+- Continued Better Humans article
+- Visited bookstore and envisioned my book under the Parenting section
+
+<br>
+
+## Saturday, November 30, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Progress with Better Humans article
+- Read Introduction of Raising Anomalies to my wife out loud
+- Decided to convert home studio to a Writers studio (rearranging physical space and intent)
+
+<br>
+
+## Friday, November 29, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Continued writing Better Humans article
+- Missed sync with Shaan, will catch up next week
+
+<br>
+
+## Thursday, November 28, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Thanksgiving, no writing
+- Still interviewing Dad, taking mental notes again
+
+<br>
+
+## Wednesday, November 27, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Writing break (father was in town)
+- With my Dad in town, I was in mental-note-taking mode
+- Told my Dad I was writing a book
+
+<br>
+
+## Tuesday, November 26, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Read article on Self-Publishing myths
+- Paused Chapter 1 (just for Thanksgiving break)
+- Began writing Better Humans article (separate work, but still writing)
+
+<br>
+
 ## Monday, November 25, 2019
 **Motivation level:** ⭐️⭐️⭐️⭐️⭐️
 - Finished drafting Introduction
