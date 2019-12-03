@@ -1,3 +1,18 @@
+## Tuesday, December 3, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Better Humans article
+
+<br>
+
+## Monday, December 2, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Migrated daily updates to site
+- Made decision to return Peter's equipment
+- New goal: a chapter per week, NMW (no matter what)
+- Wrote for Better Humans during Pax's RE
+
+<br>
+
 ## Sunday, December 1, 2019
 **Motivation level:** ⭐️⭐️⭐️⭐️⭐️
 - Purchased my first Author's Chair (and ottomon)
