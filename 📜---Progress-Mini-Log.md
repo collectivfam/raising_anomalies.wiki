@@ -1,6 +1,16 @@
+## Monday, December 9, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Back to Raising Anomalies, worked on Chapter 1 intro
+- Began Chapter 1, section 1
+
+<br>
+
+
 ## Sunday, December 8, 2019
 **Motivation level:** ⭐️⭐️⭐️⭐️⭐️
-- Deployed my author's site at https://randytolentino.com. This site is intended to capture all of my written work.
+- Deployed my author's site at https://randytolentino.com. This site is intended to capture all of my written 
+work.
+- Added Google Analytics
 
 <br>
 
