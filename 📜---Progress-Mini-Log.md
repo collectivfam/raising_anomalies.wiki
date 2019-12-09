@@ -1,3 +1,43 @@
+## Sunday, December 8, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Deployed my author's site at https://randytolentino.com. This site is intended to capture all of my written work.
+
+<br>
+
+
+## Saturday, December 7, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Added final illustration and finalzed the submission
+- Made a duplicate, saved it to draft, and shared with Bobby
+- Began an author's website (using my dot com)
+
+<br>
+
+
+## Friday, December 6, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Submitted Better Humans story. There will be about a 2 week waiting period to see if it gets accepted. 
+- Added the illustrations that I toyed with
+
+<br>
+
+## Thursday, December 5, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Finished Better Humans story
+- While this might not seem like work towards Raising Anomalies, in my opinion it is. It provides me the opportunity to practice the craft and work off of the feedback I received.
+- Began exploring an illustration idea
+
+<br>
+
+## Wednesday, December 4, 2019
+**Motivation level:** ⭐️⭐️⭐️⭐️⭐️
+- Shared BH article with Khris
+- Tried making multiple edits to the story, but it just wasn't working
+- Pivoted the entire narrative and approach; pretty much started from scratch
+
+<br>
+
+
 ## Tuesday, December 3, 2019
 **Motivation level:** ⭐️⭐️⭐️⭐️⭐️
 - Better Humans article
